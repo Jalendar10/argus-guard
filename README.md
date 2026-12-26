@@ -1,5 +1,11 @@
 # ARGUS Guard 4B
 
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/Jalendar10/argus-guard/blob/main/LICENSE)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-argus--guard--4b-yellow)](https://huggingface.co/jalendarreddy/argus-guard-4b)
+[![Ollama](https://img.shields.io/badge/Ollama-argus--guard--4b-black)](https://ollama.com/jalendarreddy/argus-guard-4b)
+[![Release](https://img.shields.io/github/v/release/Jalendar10/argus-guard)](https://github.com/Jalendar10/argus-guard/releases/latest)
+[![GitHub stars](https://img.shields.io/github/stars/Jalendar10/argus-guard?style=social)](https://github.com/Jalendar10/argus-guard/stargazers)
+
 ARGUS Guard checks text before it reaches your AI model or agent and says whether to **allow**, **sanitize** or **block** it.
 It covers harmful requests, jailbreaks, prompt injection, and attacks hidden in tool output, MCP descriptions, API data, documents and code issues.
 
